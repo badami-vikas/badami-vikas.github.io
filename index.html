@@ -134,7 +134,8 @@ a{color:inherit}
 @media(max-width:480px){#say{font-size:32px}.ticket h3{font-size:20px}.ticket>div+div h3{font-size:16px}.egg{width:50px;height:65px}.ticket>div{padding:24px 18px}.ticket>div+div{padding:24px 8px}.btn{padding:0 22px}.gate .row{gap:8px}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
 </style>
-<script>document.documentElement.classList.add('js');
+<script>if(location.protocol==='http:'&&location.hostname==='zazoo.me')location.replace('https://zazoo.me/'+location.hash); // the form is only taken from the secure address
+document.documentElement.classList.add('js');
 // Before the first paint: if the film is going to play, do not flash the landing first.
 if(!matchMedia('(prefers-reduced-motion: reduce)').matches&&!/^#(ask|team)$/.test(location.hash)){
   document.documentElement.classList.add('pre');
